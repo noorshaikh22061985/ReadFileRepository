@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Logic Builds Engineers</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            text-align: center;
+            padding: 20px;
+        }
+        .card {
+            background: #ffffff;
+            border-radius: 10px;
+            padding: 15px;
+            margin: 20px auto;
+            width: 320px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        img {
+            width: 100%;
+            border-radius: 8px;
+        }
+        h3 {
+            margin-top: 10px;
+            color: #333;
+        }
+        p {
+            color: #555;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+<!--
+	
+	In modern HTML, developers can create custom tags, known as Custom Elements, to represent reusable components. These tags behave like native HTML elements and improve readability,
+	structure, and maintainability of the UI.
+-->
+<h1>Dedicated to Engineers Who Think in Logic</h1>
+<p>Simple ideas. Strong logic. Great engineering.</p>
+
+<!-- Image 1 -->
+<div class="card">
+    <img src="https://picsum.photos/seed/logic/300/200"
+         alt="Logic is the foundation of engineering">
+    <h3>Logic First</h3>
+    <p>Strong logic creates clean, reliable, and scalable code.</p>
+</div>
+
+<!-- Image 2 -->
+<div class="card">
+    <img src="https://picsum.photos/seed/problem-solving/300/200"
+         alt="Problem solving mindset for engineers">
+    <h3>Problem Solver</h3>
+    <p>An engineer’s true power lies in breaking problems into solutions.</p>
+</div>
+
+<!-- Image 3 -->
+<div class="card">
+    <img src="https://picsum.photos/seed/innovation/300/200"
+         alt="Innovation through structured thinking">
+    <h3>Think • Build • Improve</h3>
+    <p>Logic + consistency turn ideas into innovation.</p>
+</div>
+
+</body>
+</html>
